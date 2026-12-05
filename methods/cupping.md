@@ -89,6 +89,4 @@ Official protocol uses 5 cups per sample; for home use, 2–3 per sample is enou
 
 ## Session Log
 
-| Date | Coffee(s) | Water (recipe ID) | Dose / water | Grind setting | Notes |
-|---|---|---|---|---|---|
-| | | | | | |
+Sessions are recorded in the [Cupping Log](../cupping/index.md): one entry per session, with a score card per bowl and the roast it came from. New sessions and roasts are entered there with a form and saved straight into this site.

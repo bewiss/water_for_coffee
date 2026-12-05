@@ -1,0 +1,15 @@
+<script>
+window.WC_STORE_CFG = { repo: {{ site.cupping_repo | jsonify }}, branch: {{ site.cupping_branch | jsonify }} };
+window.WC_CUP = {
+  roasts: {{ site.data.roasts | jsonify }},
+  sessions: {{ site.data.cupping | jsonify }},
+  recipes: {{ site.data.recipes.own | map: "id" | jsonify }},
+  urls: {
+    log: {{ '/cupping/' | relative_url | jsonify }},
+    form: {{ '/cupping/new.html' | relative_url | jsonify }},
+    roasts: {{ '/cupping/roasts.html' | relative_url | jsonify }}
+  }
+};
+</script>
+<script src="{{ '/assets/js/github_store.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/cupping.js' | relative_url }}"></script>

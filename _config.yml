@@ -9,6 +9,10 @@ relative_links:
   enabled: true
   collections: false
 
+# Cupping Log: the site saves roasts and sessions into this repo via the GitHub API
+cupping_repo: bewiss/water_for_coffee
+cupping_branch: main
+
 color_scheme: light
 search_enabled: true
 heading_anchors: true
@@ -37,3 +41,4 @@ exclude:
   - CLAUDE.md
   - README.md
   - sources/
+  - .env

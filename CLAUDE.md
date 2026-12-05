@@ -16,6 +16,7 @@ The notes are published as a GitHub Pages site at https://bewiss.github.io/water
 - `methods/` — [concentrate_dilution.md](methods/concentrate_dilution.md), [drop_dosing.md](methods/drop_dosing.md) (Bottles D/E, pipette calibration), [cupping.md](methods/cupping.md) (SCA protocol for 250 mL bowls, DF64V/SSP LSV3).
 - `experiments/` — [index.md](experiments/index.md) is the **Experiment Log** (running table of every recipe by ID + open questions); one page per write-up: [exp1.md](experiments/exp1.md) (defines Bottles A/B/C), [exp2.md](experiments/exp2.md), [exp3.md](experiments/exp3.md), [armse.md](experiments/armse.md).
 - [calculator.md](calculator.md) — dosing calculator (brew water from Bottles A/B/C, drops from D–H into the cup, raw salt / new-concentrate masses). Logic in [assets/js/calculator.js](assets/js/calculator.js); bottle strengths from the `grams`/`volume_ml`/`molar_mass` fields in `_data/bottles.yml`, salts from [_data/salts.yml](_data/salts.yml), presets from `_data/recipes.yml`.
+- `cupping/` — the **Cupping Log**: [index.md](cupping/index.md) (session cards), [new.md](cupping/new.md) (session form, `?edit=<id>`), [roasts.md](cupping/roasts.md) (roast table + form, `?edit=<logfile>`). Logic in [assets/js/cupping.js](assets/js/cupping.js), GitHub saving in [assets/js/github_store.js](assets/js/github_store.js).
 - [reference.md](reference.md) — glossary, SCA water standard, local tap water, sources/further reading.
 
 ### Site mechanics
@@ -23,6 +24,9 @@ The notes are published as a GitHub Pages site at https://bewiss.github.io/water
 - Every page needs front matter: `title`, `nav_order`, and `parent: <section title>` for pages inside a section folder (section `index.md` has `has_children: true`).
 - Link between pages with **relative `.md` paths** (e.g. `../methods/drop_dosing.md#dilution-caveat`); `jekyll-relative-links` converts them, and they also work in the editor preview.
 - Recipe cards and the GH/KH chart on `recipes/index.md` are generated from [_data/recipes.yml](_data/recipes.yml); bottle cards from [_data/bottles.yml](_data/bottles.yml). **When a recipe or bottle is added or changed in the Markdown, update the matching `_data` file too.** Rendering lives in `_includes/` (recipe_cards, bottle_cards, gh_kh_chart, theme toggle), [assets/js/gh_kh_chart.js](assets/js/gh_kh_chart.js) and [_sass/custom/custom.scss](_sass/custom/custom.scss).
+- **Cupping data is written by the site itself.** The Cupping Log forms commit JSON files straight to `main` through the GitHub API, using the user's fine-grained token (stored only in their browser's localStorage, repo set in `_config.yml` `cupping_repo`/`cupping_branch`). So **run `git pull` before editing locally**, or pushes will be rejected. Never put the token in any file; `.env` is gitignored and excluded from the site.
+  - `_data/roasts/<logfile>.json`: `{logfile, country, bean, date YYYY-MM-DD, profile, fc_time "mm:ss", fc_temp, end_time, end_temp, dev_time "mm:ss", dev_percent, notes, updated}`.
+  - `_data/cupping/<date>-<n>.json`: `{id, date, water, dose_g, water_g, temp_c, grind, rpm, notes, updated, bowls:[{roast (logfile), aroma, flavor, acidity, body, sweetness, overall (1–10, 0.5 steps), descriptors:[...], notes}]}`. Bowl score = mean of the six attributes.
 - Local preview: `docker run --rm -v "$PWD":/srv/jekyll -p 4000:4000 jekyll/jekyll:pages jekyll serve --baseurl ""` (or just push and check the live site).
 
 ## Domain Notes
