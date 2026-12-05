@@ -1,0 +1,11 @@
+title: Water for Coffee
+description: Remineralized RO water recipes for espresso
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - CLAUDE.md
+  - sources/
