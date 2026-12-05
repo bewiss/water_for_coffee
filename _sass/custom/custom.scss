@@ -69,3 +69,49 @@ ul.wc-mix li { margin: 0; }
 .wc-key-bh { border: 1.5px solid $grey-dk-000; border-radius: 50%; }
 .wc-key-sca { background: rgba($green-000, 0.35); border: 1px solid $green-000; }
 .wc-key-esp { background: rgba($blue-000, 0.12); border: 1px dashed $blue-000; }
+
+// ---- Dosing calculator ---------------------------------------------------
+.wc-calc { margin: 1.5rem 0; }
+.wc-calc-box {
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  padding: 0.75rem 1rem 1rem;
+  margin: 0 0 1rem;
+  min-width: 0;
+}
+.wc-calc-box legend { font-weight: 700; padding: 0 0.4rem; }
+.wc-calc-row { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; margin-top: 0.5rem; }
+.wc-calc-row label { display: flex; flex-direction: column; font-size: 0.8rem; color: $grey-dk-000; flex: 1 1 11rem; min-width: 0; }
+.wc-calc input, .wc-calc select {
+  margin-top: 0.25rem;
+  font: inherit;
+  font-size: 1rem;
+  color: $body-text-color;
+  background: $body-background-color;
+  border: 1px solid $border-color;
+  border-radius: 4px;
+  padding: 0.4rem 0.5rem;
+  width: 100%;
+  max-width: 100%;
+}
+.wc-calc input:focus, .wc-calc select:focus { outline: 2px solid $link-color; outline-offset: 1px; }
+.wc-calc-tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.25rem 0 0.5rem; }
+.wc-calc-tabs button {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid $border-color;
+  background: transparent;
+  color: $body-text-color;
+  cursor: pointer;
+}
+.wc-calc-tabs button[aria-selected="true"] { background: $link-color; border-color: $link-color; color: #fff; }
+.wc-calc-help { font-size: 0.85rem; color: $grey-dk-000; margin: 0.5rem 0 0; }
+.wc-calc-range { font-size: 0.85rem; margin: 0.75rem 0 0; }
+.wc-ok { color: $green-200; font-weight: 600; }
+.wc-warn { color: $red-200; font-weight: 600; }
+.wc-calc-out h4 { margin: 0.75rem 0 0.25rem; font-size: 0.9rem; }
+table.wc-calc-table { margin: 0.25rem 0 0; min-width: 0; }
+.wc-calc-table td:nth-child(n+2) { white-space: nowrap; }
+.wc-calc-table strong { font-size: 1.05rem; }

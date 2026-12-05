@@ -1,11 +1,15 @@
 # Concentrate bottles, shown on ingredients/bottles.md.
 # The detailed write-up for each bottle lives on the page in `link`. Keep the
-# numbers here in sync with it.
+# numbers here in sync with it. grams / volume_ml / molar_mass drive the
+# dosing calculator (calculator.md).
 
 - id: A
   salt: "Epsom salt (MgSO4·7H2O)"
   raises: GH
   recipe: "2.45 g, top up to 1000 mL"
+  grams: 2.45          # salt in the bottle (used by the calculator)
+  volume_ml: 1000
+  molar_mass: 246.47
   strength: "≈ 1000 ppm as CaCO3: X mL in 1 L of finished water ≈ X ppm GH"
   use: Brew water (mL/L)
   link: /experiments/exp1.html#bottle-a--gh-concentrate-epsom-salt-only
@@ -14,6 +18,9 @@
   salt: "Baking soda (NaHCO3)"
   raises: KH
   recipe: "1.68 g, top up to 1000 mL"
+  grams: 1.68          # salt in the bottle (used by the calculator)
+  volume_ml: 1000
+  molar_mass: 84.01
   strength: "≈ 1000 ppm as CaCO3: X mL in 1 L ≈ X ppm KH"
   use: Brew water (mL/L)
   link: /experiments/exp1.html#bottle-b--kh-concentrate-baking-soda-only
@@ -22,6 +29,9 @@
   salt: "Potassium bicarbonate (KHCO3)"
   raises: KH
   recipe: "2.00 g, top up to 1000 mL"
+  grams: 2.00          # salt in the bottle (used by the calculator)
+  volume_ml: 1000
+  molar_mass: 100.12
   strength: "Same as Bottle B: X mL in 1 L ≈ X ppm KH (drop-in swap for B)"
   use: Brew water (mL/L)
   link: /experiments/exp1.html#bottle-c--alternate-kh-concentrate-potassium-bicarbonate
@@ -30,6 +40,9 @@
   salt: "Epsom salt (MgSO4·7H2O)"
   raises: GH
   recipe: "0.493 g, top up to 100 mL"
+  grams: 0.493          # salt in the bottle (used by the calculator)
+  volume_ml: 100
+  molar_mass: 246.47
   strength: "1 g into 100 g of beverage ≈ 20 ppm GH (1 drop ≈ 1.18 ppm)"
   use: Drops into the cup
   link: /methods/drop_dosing.html#bottle-d--e--drops-concentrates
@@ -38,6 +51,9 @@
   salt: "Potassium bicarbonate (KHCO3)"
   raises: KH
   recipe: "0.400 g, top up to 100 mL"
+  grams: 0.400          # salt in the bottle (used by the calculator)
+  volume_ml: 100
+  molar_mass: 100.12
   strength: "1 g into 100 g of beverage ≈ 20 ppm KH (1 drop ≈ 1.18 ppm)"
   use: Drops into the cup
   link: /methods/drop_dosing.html#bottle-d--e--drops-concentrates
@@ -46,6 +62,9 @@
   salt: "Calcium chloride, anhydrous (CaCl2)"
   raises: GH
   recipe: "0.222 g, top up to 100 mL"
+  grams: 0.222          # salt in the bottle (used by the calculator)
+  volume_ml: 100
+  molar_mass: 110.98
   strength: "1 g into 100 g of beverage ≈ 20 ppm GH"
   use: Drops into the cup (taste tests)
   link: /ingredients/taste.html#drop-concentrates-bottle-de-convention
@@ -54,6 +73,9 @@
   salt: "Magnesium chloride (MgCl2·6H2O)"
   raises: GH
   recipe: "0.406 g, top up to 100 mL"
+  grams: 0.406          # salt in the bottle (used by the calculator)
+  volume_ml: 100
+  molar_mass: 203.3
   strength: "1 g into 100 g of beverage ≈ 20 ppm GH"
   use: Drops into the cup (taste tests)
   link: /ingredients/taste.html#drop-concentrates-bottle-de-convention
@@ -62,6 +84,9 @@
   salt: "Baking soda (NaHCO3)"
   raises: KH
   recipe: "0.336 g, top up to 100 mL"
+  grams: 0.336          # salt in the bottle (used by the calculator)
+  volume_ml: 100
+  molar_mass: 84.01
   strength: "1 g into 100 g of beverage ≈ 20 ppm KH"
   use: Drops into the cup (taste tests)
   link: /ingredients/taste.html#drop-concentrates-bottle-de-convention

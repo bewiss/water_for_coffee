@@ -19,6 +19,7 @@ Notes and recipes for remineralizing reverse-osmosis (RO) water for espresso. Ba
 |---|---|
 | The recipe I drink every day | [Baseline (E0)](recipes/baseline.md) |
 | All recipes compared, on a GH/KH chart | [Recipes](recipes/index.md) |
+| How much of each bottle or salt to add | [Calculator](calculator.md) |
 | What's in each concentrate bottle | [Bottles A–H](ingredients/bottles.md) |
 | What each salt does to taste | [How Does It Taste?](ingredients/taste.md) |
 | How dosing works | [Concentrate + Dilution](methods/concentrate_dilution.md) · [Drop Dosing](methods/drop_dosing.md) |

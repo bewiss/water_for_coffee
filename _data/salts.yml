@@ -1,0 +1,7 @@
+# Salts for the calculator's "Raw salts" mode. factor = equivalents per mole
+# for ppm as CaCO3: 2 for Mg/Ca salts (GH), 1 for bicarbonates (KH).
+- { key: epsom, name: "Epsom salt (MgSO4·7H2O)", raises: GH, molar_mass: 246.47, factor: 2 }
+- { key: mgcl2, name: "Magnesium chloride (MgCl2·6H2O)", raises: GH, molar_mass: 203.30, factor: 2 }
+- { key: cacl2, name: "Calcium chloride, anhydrous (CaCl2)", raises: GH, molar_mass: 110.98, factor: 2 }
+- { key: khco3, name: "Potassium bicarbonate (KHCO3)", raises: KH, molar_mass: 100.12, factor: 1 }
+- { key: nahco3, name: "Baking soda (NaHCO3)", raises: KH, molar_mass: 84.01, factor: 1 }

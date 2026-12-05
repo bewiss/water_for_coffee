@@ -18,4 +18,6 @@ The crafter spreadsheet's recipes all target E0's GH ≈ 87.5 / KH ≈ 40.5, so 
 
 ## My recipes
 
+To mix any of these (or something in between) at a different batch size, use the [Calculator](../calculator.md).
+
 {% include recipe_cards.html %}

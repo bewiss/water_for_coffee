@@ -15,6 +15,7 @@ The notes are published as a GitHub Pages site at https://bewiss.github.io/water
 - `ingredients/` — [minerals.md](ingredients/minerals.md) (available salts, NaHCO3 vs KHCO3), [bottles.md](ingredients/bottles.md) (cards for concentrate Bottles A–H), [taste.md](ingredients/taste.md) (per-mineral taste effects; "My notes" column is the user's own tasting; also defines Bottles F/G/H).
 - `methods/` — [concentrate_dilution.md](methods/concentrate_dilution.md), [drop_dosing.md](methods/drop_dosing.md) (Bottles D/E, pipette calibration), [cupping.md](methods/cupping.md) (SCA protocol for 250 mL bowls, DF64V/SSP LSV3).
 - `experiments/` — [index.md](experiments/index.md) is the **Experiment Log** (running table of every recipe by ID + open questions); one page per write-up: [exp1.md](experiments/exp1.md) (defines Bottles A/B/C), [exp2.md](experiments/exp2.md), [exp3.md](experiments/exp3.md), [armse.md](experiments/armse.md).
+- [calculator.md](calculator.md) — dosing calculator (brew water from Bottles A/B/C, drops from D–H into the cup, raw salt / new-concentrate masses). Logic in [assets/js/calculator.js](assets/js/calculator.js); bottle strengths from the `grams`/`volume_ml`/`molar_mass` fields in `_data/bottles.yml`, salts from [_data/salts.yml](_data/salts.yml), presets from `_data/recipes.yml`.
 - [reference.md](reference.md) — glossary, SCA water standard, local tap water, sources/further reading.
 
 ### Site mechanics
