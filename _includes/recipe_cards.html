@@ -1,0 +1,23 @@
+<div class="wc-cards">
+{% for r in site.data.recipes.own %}
+  {% assign status_class = r.status | downcase | replace: " ", "-" %}
+  <div class="wc-card">
+    <div class="wc-card-head">
+      <span class="wc-id">{{ r.id }}</span>
+      <span class="wc-status wc-status-{{ status_class }}">{{ r.status }}</span>
+    </div>
+    <div class="wc-card-name">{{ r.name }}</div>
+    <div class="wc-metrics">
+      <div><span class="wc-num">{{ r.gh }}</span><span class="wc-unit">GH ppm</span></div>
+      <div><span class="wc-num">{{ r.kh }}</span><span class="wc-unit">KH ppm</span></div>
+    </div>
+    <div class="wc-label">{{ r.method }}</div>
+    <ul class="wc-mix">
+      {% for m in r.mix %}<li>{{ m }}</li>{% endfor %}
+    </ul>
+    <div class="wc-dose">{{ r.dose }}</div>
+    {% if r.taste != "" %}<div class="wc-taste">“{{ r.taste }}”</div>{% endif %}
+    <a class="wc-more" href="{{ r.link | relative_url }}">Details →</a>
+  </div>
+{% endfor %}
+</div>

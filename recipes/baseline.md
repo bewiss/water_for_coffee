@@ -1,6 +1,12 @@
+---
+title: Baseline (E0)
+parent: Recipes
+nav_order: 1
+---
+
 # Current Baseline Recipe: "Epsom_KHCO3" (ID: E0)
 
-See [reference.md](reference.md) for the glossary, ingredient table, and dosing method this recipe follows, and [experiment_log.md](experiment_log.md) for how it compares to variations tried.
+See [Concentrate + Dilution](../methods/concentrate_dilution.md) for the dosing method this recipe follows, [Minerals](../ingredients/minerals.md#available-minerals) for the ingredients, and [Experiment Log](../experiments/index.md) for how it compares to variations tried.
 
 Two minerals only: Epsom Salt (MgSO4·7H2O) + Potassium Bicarbonate (KHCO3).
 

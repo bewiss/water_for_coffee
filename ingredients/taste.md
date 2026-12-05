@@ -1,6 +1,21 @@
-# How Does It Taste? — Single-Mineral Effects
+---
+title: How Does It Taste?
+parent: Ingredients
+nav_order: 3
+---
 
-How each available mineral changes the taste of a coffee beverage when added **on its own, directly into the finished cup** (no effect on extraction — only the ion's own taste plus its interaction with the coffee's acids). For dosing into brew water instead, minerals additionally change extraction; see [experiments.md](experiments.md).
+# How Does It Taste? — Single-Mineral Effects
+{: .no_toc }
+
+<details markdown="block">
+<summary>Contents</summary>
+{: .text-delta }
+1. TOC
+{:toc}
+</details>
+
+
+How each available mineral changes the taste of a coffee beverage when added **on its own, directly into the finished cup** (no effect on extraction — only the ion's own taste plus its interaction with the coffee's acids). For dosing into brew water instead, minerals additionally change extraction; see the [Experiments](../experiments/index.md).
 
 > **Status:** the "Expected effect" column is general community knowledge (Barista Hustle, Lotus-style drop dosing), **not yet verified by my own tasting**. Fill in "My notes" as each mineral is tested.
 
@@ -25,7 +40,7 @@ How each available mineral changes the taste of a coffee beverage when added **o
 
 - Same coffee for every test; keep one **undosed control cup** and compare side by side, ideally blind.
 - Start with **very small doses** (a few drops of a concentrate) — large doses mostly just taste like the salt.
-- Record the concentrate (salt mass + water volume) and the number of drops/grams added, so results are reproducible. See [drop_dosing.md](drop_dosing.md) for the drop-dosing setup.
+- Record the concentrate (salt mass + water volume) and the number of drops/grams added, so results are reproducible. See [Drop Dosing](../methods/drop_dosing.md) for the drop-dosing setup.
 
 ## Chloride Dosing for My Standard Cup
 
@@ -48,7 +63,7 @@ These are per salt on its own; if both chlorides are added to the same cup, thei
 
 ### Drop concentrates (Bottle D/E convention)
 
-Same strength convention as Bottles D/E in [drop_dosing.md](drop_dosing.md#calibration-convention): **1 g of concentrate into 100 g of beverage ≈ 20 ppm GH as CaCO3.** With my pipette (measured 58.8 mg/drop, 17 drops = 1 g): **1 drop into 100 g ≈ 1.18 ppm.**
+Same strength convention as Bottles D/E in [Drop Dosing](../methods/drop_dosing.md#calibration-convention): **1 g of concentrate into 100 g of beverage ≈ 20 ppm GH as CaCO3.** With my pipette (measured 58.8 mg/drop, 17 drops = 1 g): **1 drop into 100 g ≈ 1.18 ppm.**
 
 - **Bottle F — CaCl2 Drops Concentrate**: CaCl2 (anhydrous) **0.222 g**, topped up to **100 mL** with RO water (2.22 mg salt per g; 0.130 mg per drop).
 - **Bottle G — MgCl2 Drops Concentrate**: MgCl2·6H2O **0.406 g**, topped up to **100 mL** with RO water (4.06 mg salt per g; 0.239 mg per drop).
@@ -68,7 +83,7 @@ For the 60 g cup: **drops = target ppm × 0.51** → 50 ppm ≈ 26 drops, 87.5 p
 
 ### Use the 30 g top-up water as the carrier
 
-Instead of counting drops, weigh the concentrate on a 0.01 g scale (in the 60 g cup **1 g concentrate ≈ 33 ppm GH**, independent of drop size), then top up with plain RO to 30 g total. The final beverage mass stays at 60 g, so there is no extra dilution (avoids the [dilution caveat](drop_dosing.md#dilution-caveat)).
+Instead of counting drops, weigh the concentrate on a 0.01 g scale (in the 60 g cup **1 g concentrate ≈ 33 ppm GH**, independent of drop size), then top up with plain RO to 30 g total. The final beverage mass stays at 60 g, so there is no extra dilution (avoids the [dilution caveat](../methods/drop_dosing.md#dilution-caveat)).
 
 | Target GH | Concentrate (F or G) | Plain RO top-up | Total added |
 |---|---|---|---|

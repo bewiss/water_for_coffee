@@ -1,0 +1,67 @@
+# Concentrate bottles, shown on ingredients/bottles.md.
+# The detailed write-up for each bottle lives on the page in `link`. Keep the
+# numbers here in sync with it.
+
+- id: A
+  salt: "Epsom salt (MgSO4·7H2O)"
+  raises: GH
+  recipe: "2.45 g, top up to 1000 mL"
+  strength: "≈ 1000 ppm as CaCO3: X mL in 1 L of finished water ≈ X ppm GH"
+  use: Brew water (mL/L)
+  link: /experiments/exp1.html#bottle-a--gh-concentrate-epsom-salt-only
+
+- id: B
+  salt: "Baking soda (NaHCO3)"
+  raises: KH
+  recipe: "1.68 g, top up to 1000 mL"
+  strength: "≈ 1000 ppm as CaCO3: X mL in 1 L ≈ X ppm KH"
+  use: Brew water (mL/L)
+  link: /experiments/exp1.html#bottle-b--kh-concentrate-baking-soda-only
+
+- id: C
+  salt: "Potassium bicarbonate (KHCO3)"
+  raises: KH
+  recipe: "2.00 g, top up to 1000 mL"
+  strength: "Same as Bottle B: X mL in 1 L ≈ X ppm KH (drop-in swap for B)"
+  use: Brew water (mL/L)
+  link: /experiments/exp1.html#bottle-c--alternate-kh-concentrate-potassium-bicarbonate
+
+- id: D
+  salt: "Epsom salt (MgSO4·7H2O)"
+  raises: GH
+  recipe: "0.493 g, top up to 100 mL"
+  strength: "1 g into 100 g of beverage ≈ 20 ppm GH (1 drop ≈ 1.18 ppm)"
+  use: Drops into the cup
+  link: /methods/drop_dosing.html#bottle-d--e--drops-concentrates
+
+- id: E
+  salt: "Potassium bicarbonate (KHCO3)"
+  raises: KH
+  recipe: "0.400 g, top up to 100 mL"
+  strength: "1 g into 100 g of beverage ≈ 20 ppm KH (1 drop ≈ 1.18 ppm)"
+  use: Drops into the cup
+  link: /methods/drop_dosing.html#bottle-d--e--drops-concentrates
+
+- id: F
+  salt: "Calcium chloride, anhydrous (CaCl2)"
+  raises: GH
+  recipe: "0.222 g, top up to 100 mL"
+  strength: "1 g into 100 g of beverage ≈ 20 ppm GH"
+  use: Drops into the cup (taste tests)
+  link: /ingredients/taste.html#drop-concentrates-bottle-de-convention
+
+- id: G
+  salt: "Magnesium chloride (MgCl2·6H2O)"
+  raises: GH
+  recipe: "0.406 g, top up to 100 mL"
+  strength: "1 g into 100 g of beverage ≈ 20 ppm GH"
+  use: Drops into the cup (taste tests)
+  link: /ingredients/taste.html#drop-concentrates-bottle-de-convention
+
+- id: H
+  salt: "Baking soda (NaHCO3)"
+  raises: KH
+  recipe: "0.336 g, top up to 100 mL"
+  strength: "1 g into 100 g of beverage ≈ 20 ppm KH"
+  use: Drops into the cup (taste tests)
+  link: /ingredients/taste.html#drop-concentrates-bottle-de-convention

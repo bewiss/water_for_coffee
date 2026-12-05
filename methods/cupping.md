@@ -1,4 +1,19 @@
+---
+title: Cupping
+parent: Methods
+nav_order: 3
+---
+
 # Cupping (SCA Protocol, Home Setup)
+{: .no_toc }
+
+<details markdown="block">
+<summary>Contents</summary>
+{: .text-delta }
+1. TOC
+{:toc}
+</details>
+
 
 How to run a cupping at home with my equipment, following the SCA (formerly SCAA) cupping protocol.
 
@@ -27,7 +42,7 @@ The grounds take up volume, so less than 250 mL of water actually fits. Calibrat
 
 ## Cupping Water (Drop Concentrates D/E)
 
-Mineralize the **whole kettle batch** before heating, not each bowl — every bowl must get identical water. Uses Bottle D (Epsom, GH) and Bottle E (KHCO3, KH) from [drop_dosing.md](drop_dosing.md), with the measured pipette drop of **58.8 mg** (17 drops = 1 g).
+Mineralize the **whole kettle batch** before heating, not each bowl — every bowl must get identical water. Uses Bottle D (Epsom, GH) and Bottle E (KHCO3, KH) from [Drop Dosing](drop_dosing.md), with the measured pipette drop of **58.8 mg** (17 drops = 1 g).
 
 Formulas (M = total water mass in g, concentrate included — weigh concentrate in, then top up with RO to M):
 
@@ -43,7 +58,7 @@ drops                = target_ppm × M / 117.6   (58.8 mg/drop)
 | E3 favourite (GH 129.4 / KH 75.0) | 250 g (1 bowl) | 16.2 g (≈275 drops) | 9.4 g (≈160 drops) | 250 g |
 | E3 favourite (GH 129.4 / KH 75.0) | 1000 g | 64.7 g | 37.5 g | 1000 g |
 
-At these volumes, **weigh grams — don't count drops** (hundreds of drops per bowl). A 1 L batch also uses up a large share of a 100 mL drop bottle; for regular cupping, the mL/L concentrates are a better fit: Bottles A/B/C ([experiments.md](experiments.md), "X mL into 1 L ≈ X ppm") or the E0 baseline concentrate at 100 g/L ([baseline.md](baseline.md)).
+At these volumes, **weigh grams — don't count drops** (hundreds of drops per bowl). A 1 L batch also uses up a large share of a 100 mL drop bottle; for regular cupping, the mL/L concentrates are a better fit: [Bottles A/B/C](../ingredients/bottles.md) ("X mL into 1 L ≈ X ppm") or the E0 baseline concentrate at 100 g/L ([Baseline (E0)](../recipes/baseline.md)).
 
 ## Grind Size
 

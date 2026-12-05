@@ -1,0 +1,71 @@
+// Site-specific styles. Just the Docs compiles this into both the light and the
+// dark stylesheet, so the $… colour variables below follow the active scheme.
+
+.wc-theme-toggle { margin: auto 0.5rem; white-space: nowrap; }
+
+// ---- Cards ---------------------------------------------------------------
+.wc-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.wc-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  padding: 1rem;
+  background: $body-background-color;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.wc-card-head { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+.wc-id { font-weight: 700; font-size: 1.1rem; color: $link-color; }
+.wc-card-name { font-weight: 600; margin: 0.25rem 0 0.75rem; }
+.wc-status {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid $border-color;
+  white-space: nowrap;
+}
+.wc-status-in-use, .wc-status-favorite { background: $green-000; color: #fff; border-color: $green-000; }
+.wc-status-testing { background: $yellow-000; color: #222; border-color: $yellow-000; }
+.wc-raises-gh { background: $purple-000; color: #fff; border-color: $purple-000; }
+.wc-raises-kh { background: $blue-000; color: #fff; border-color: $blue-000; }
+.wc-metrics { display: flex; gap: 1.5rem; margin-bottom: 0.75rem; }
+.wc-metrics > div { display: flex; flex-direction: column; }
+.wc-num { font-size: 1.5rem; font-weight: 700; line-height: 1.1; }
+.wc-unit { font-size: 0.7rem; color: $grey-dk-000; text-transform: uppercase; letter-spacing: 0.04em; }
+.wc-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.04em; color: $grey-dk-000; margin-top: 0.5rem; }
+ul.wc-mix { margin: 0.2rem 0 0.2rem 1rem; padding: 0; }
+ul.wc-mix li { margin: 0; }
+.wc-dose { margin-top: 0.1rem; }
+.wc-small { font-size: 0.85rem; }
+.wc-taste { margin-top: 0.75rem; font-style: italic; }
+.wc-more { margin-top: auto; padding-top: 0.75rem; font-weight: 600; }
+
+// ---- GH/KH chart ---------------------------------------------------------
+.wc-chart { margin: 1.5rem 0; }
+.wc-svg { width: 100%; max-width: 760px; height: auto; display: block; font-family: inherit; }
+.wc-grid { stroke: $border-color; stroke-width: 1; }
+.wc-axis { stroke: $body-text-color; stroke-width: 1.2; }
+.wc-tick { fill: $grey-dk-000; font-size: 12px; }
+.wc-axis-label { fill: $body-text-color; font-size: 13px; }
+.wc-zone-sca { fill: rgba($green-000, 0.22); stroke: $green-000; stroke-width: 1; }
+.wc-zone-esp { fill: rgba($blue-000, 0.08); stroke: $blue-000; stroke-width: 1; stroke-dasharray: 4 3; }
+.wc-zone-label { fill: $grey-dk-000; font-size: 12px; }
+.wc-pt-bh circle { fill: $body-background-color; stroke: $grey-dk-000; stroke-width: 1.2; }
+.wc-pt-bh text { fill: $grey-dk-000; font-size: 10px; font-weight: 600; }
+.wc-pt-own circle { fill: $link-color; stroke: $body-background-color; stroke-width: 1.5; }
+.wc-pt-own text { fill: $body-heading-color; font-size: 13px; font-weight: 700; }
+.wc-chart figcaption { font-size: 0.85rem; color: $grey-dk-000; margin-top: 0.5rem; line-height: 1.8; }
+.wc-key { display: inline-block; width: 0.9rem; height: 0.9rem; vertical-align: -0.1rem; margin: 0 0.3rem 0 0.8rem; border-radius: 3px; }
+.wc-key:first-child { margin-left: 0; }
+.wc-key-own { background: $link-color; border-radius: 50%; }
+.wc-key-bh { border: 1.5px solid $grey-dk-000; border-radius: 50%; }
+.wc-key-sca { background: rgba($green-000, 0.35); border: 1px solid $green-000; }
+.wc-key-esp { background: rgba($blue-000, 0.12); border: 1px dashed $blue-000; }

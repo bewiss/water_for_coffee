@@ -1,0 +1,18 @@
+<div class="wc-cards">
+{% for b in site.data.bottles %}
+  <div class="wc-card">
+    <div class="wc-card-head">
+      <span class="wc-id">Bottle {{ b.id }}</span>
+      <span class="wc-status wc-raises-{{ b.raises | downcase }}">raises {{ b.raises }}</span>
+    </div>
+    <div class="wc-card-name">{{ b.salt }}</div>
+    <div class="wc-label">Mix</div>
+    <div class="wc-dose">{{ b.recipe }}</div>
+    <div class="wc-label">Strength</div>
+    <div class="wc-small">{{ b.strength }}</div>
+    <div class="wc-label">Used for</div>
+    <div class="wc-small">{{ b.use }}</div>
+    <a class="wc-more" href="{{ b.link | relative_url }}">Details →</a>
+  </div>
+{% endfor %}
+</div>

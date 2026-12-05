@@ -1,0 +1,96 @@
+# Recipe numbers for the recipe cards and the GH/KH chart on recipes/index.md.
+# experiments/index.md (the log) is the source of truth. When a recipe is
+# added or changed there, update this file too.
+# gh / kh = ppm as CaCO3 in the final brew water (or in the cup, for drop dosing).
+
+own:
+  - id: E0
+    name: Epsom_KHCO3
+    label: left
+    status: In use
+    gh: 87.4
+    kh: 40.5
+    method: One concentrate
+    mix:
+      - "Epsom salt 2.15 g + KHCO3 0.81 g, top up to 1000 mL"
+    dose: "100 g concentrate per 1 L final water"
+    taste: ""
+    link: /recipes/baseline.html
+
+  - id: E1-LOW
+    name: Low-End (two-bottle)
+    label: left   # chart label goes left of the point
+    status: Tested
+    gh: 50.8
+    kh: 40.0
+    method: Bottles A + B
+    mix:
+      - "Bottle A (Epsom): 51 mL"
+      - "Bottle B (NaHCO3): 40 mL"
+    dose: "Top up with RO to 1 L"
+    taste: ""
+    link: /experiments/exp1.html
+
+  - id: E1-HIGH
+    name: High-End (two-bottle)
+    status: Tested
+    gh: 174.2
+    kh: 75.1
+    method: Bottles A + B
+    mix:
+      - "Bottle A (Epsom): 175 mL"
+      - "Bottle B (NaHCO3): 75 mL"
+    dose: "Top up with RO to 1 L"
+    taste: "More fruit and sweetness than E1-LOW, but harsh at the back of the tongue."
+    link: /experiments/exp1.html
+
+  - id: E2-130
+    name: GH step-down from E1-HIGH
+    status: Favorite
+    gh: 129.4
+    kh: 75.1
+    method: Bottles A + B
+    mix:
+      - "Bottle A (Epsom): 130 mL"
+      - "Bottle B (NaHCO3): 75 mL"
+    dose: "Top up with RO to 1 L"
+    taste: "Loved it."
+    link: /experiments/exp2.html
+
+  - id: E3-KHCO3
+    name: KHCO3 version of E2-130
+    status: Testing
+    gh: 129.4
+    kh: 75.0
+    method: Bottles A + C
+    mix:
+      - "Bottle A (Epsom): 130 mL"
+      - "Bottle C (KHCO3): 75 mL"
+    dose: "Top up with RO to 1 L"
+    taste: ""
+    link: /experiments/exp3.html
+
+  - id: D1
+    name: Drop-dosed E3-KHCO3 (into the shot)
+    status: Testing
+    gh: 129.4
+    kh: 75.0
+    chart: false
+    method: Bottles D + E, after brewing
+    mix:
+      - "Bottle D (Epsom): 19 drops (1.10 g)"
+      - "Bottle E (KHCO3): 11 drops (0.64 g)"
+    dose: "Into a 17 g shot brewed with plain RO"
+    taste: "First try used 22 + 13 drops, which delivered about 152 / 90 ppm (18% over target)."
+    link: /methods/drop_dosing.html
+
+# Barista Hustle single-bottle recipes (grams per batch read directly as ppm).
+barista_hustle:
+  - { n: 1, name: "Melbourne", gh: 23.7, kh: 11.5 }
+  - { n: 2, name: "WOC Budapest", gh: 51.2, kh: 40.1 }
+  - { n: 3, name: "SCA", gh: 68.6, kh: 40.1 }
+  - { n: 4, name: "Barista Hustle original", gh: 80.7, kh: 40.1 }
+  - { n: 5, name: "Rao Water", gh: 75.7, kh: 50.1 }
+  - { n: 6, name: "Hendon Water", gh: 99.9, kh: 30.8 }
+  - { n: 7, name: "Pretty Hard", gh: 126.1, kh: 35.1 }
+  - { n: 8, name: "Hard dot AF", gh: 176.8, kh: 45.2 }

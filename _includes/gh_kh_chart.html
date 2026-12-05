@@ -1,0 +1,13 @@
+<figure class="wc-chart">
+  <div id="wc-chart-svg" role="img" aria-label="Chart of general hardness against alkalinity for each recipe, with the SCA target zone shaded"></div>
+  <figcaption>
+    <span class="wc-key wc-key-own"></span> My recipes
+    <span class="wc-key wc-key-bh"></span> Barista Hustle recipes (numbered)
+    <span class="wc-key wc-key-sca"></span> SCA standard (GH 50–175, KH 40–70)
+    <span class="wc-key wc-key-esp"></span> Wider espresso tolerance (GH from 20, KH up to 150)
+  </figcaption>
+</figure>
+<script>
+window.WC_RECIPES = {{ site.data.recipes | jsonify }};
+</script>
+<script src="{{ '/assets/js/gh_kh_chart.js' | relative_url }}"></script>

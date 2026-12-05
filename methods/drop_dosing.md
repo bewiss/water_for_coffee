@@ -1,6 +1,21 @@
-# Drop-Dosing: Adding Minerals Directly to a Brewed Beverage
+---
+title: Drop Dosing
+parent: Methods
+nav_order: 2
+---
 
-A different paradigm from every other recipe in this project. Everywhere else ([reference.md](reference.md#method-concentrate--dilution), Bottles A/B/C in [experiments.md](experiments.md)), minerals go into the *brew water* before it touches the coffee, at a concentrate strength meant for mL-into-a-liter dosing. Here, the espresso is pulled from plain RO water with no pre-dosing, and minerals are added **after brewing, directly into the finished shot**, a few drops at a time from a pipette.
+# Drop-Dosing: Adding Minerals Directly to a Brewed Beverage
+{: .no_toc }
+
+<details markdown="block">
+<summary>Contents</summary>
+{: .text-delta }
+1. TOC
+{:toc}
+</details>
+
+
+A different paradigm from every other recipe in this project. Everywhere else ([Reference](concentrate_dilution.md), [Bottles A/B/C](../ingredients/bottles.md)), minerals go into the *brew water* before it touches the coffee, at a concentrate strength meant for mL-into-a-liter dosing. Here, the espresso is pulled from plain RO water with no pre-dosing, and minerals are added **after brewing, directly into the finished shot**, a few drops at a time from a pipette.
 
 ## Why
 
@@ -24,7 +39,7 @@ Far more concentrated than Bottles A/B/C, and **not interchangeable with them** 
 
 The original design mirrors Bottle A/B/C's "X mL into 1 L ≈ X ppm" rule — just rescaled from a liter of brew water down to a drop into a shot-sized beverage.
 
-**Derivation**, using the same GH/KH-as-CaCO3 formulas from [experiments.md](experiments.md#alkalinity-kh--verifying-the-numbers-from-first-principles):
+**Derivation**, using the same GH/KH-as-CaCO3 formulas from [Experiment 1](../experiments/exp1.md#alkalinity-kh--verifying-the-numbers-from-first-principles):
 
 ```
 GH (ppm as CaCO3) = (Epsom mg delivered / beverage g) ÷ 246.47 × 2 × 50045
@@ -49,14 +64,14 @@ Weighing grams on a 0.01 g scale is more reliable than counting drops. Reusable 
 
 ## Worked Example — E3-KHCO3 Equivalent in a 17 g Shot
 
-Espresso brewed from 2 ppm RO water, shot weighs 17 g. Target: reproduce [Experiment 3](experiments.md#experiment-3-khco3-version-of-e2-130-bottle-c)'s GH ≈ 129.4 ppm / KH ≈ 75.0 ppm as CaCO3.
+Espresso brewed from 2 ppm RO water, shot weighs 17 g. Target: reproduce [Experiment 3](../experiments/exp3.md)'s GH ≈ 129.4 ppm / KH ≈ 75.0 ppm as CaCO3.
 
 - **Bottle D (GH)**: 129.4 × 17 / 117.6 ≈ 18.7 → **19 drops** (= 1.10 g)
 - **Bottle E (KH)**: 75.0 × 17 / 117.6 ≈ 10.8 → **11 drops** (= 0.64 g)
 
-(Previously 22 + 13 drops at the assumed 50 mg/drop — with the real 58.8 mg/drop those actually delivered ≈ 152 ppm GH / ≈ 90 ppm KH, ~18% above target. See D1 in [experiment_log.md](experiment_log.md).)
+(Previously 22 + 13 drops at the assumed 50 mg/drop — with the real 58.8 mg/drop those actually delivered ≈ 152 ppm GH / ≈ 90 ppm KH, ~18% above target. See D1 in [Experiment Log](../experiments/index.md).)
 
-**Sanity check against raw salt mass**: E3's final brew water carries Epsom 318.5 mg/L and KHCO3 150 mg/L (per [experiments.md](experiments.md)). Scaled to 17 g of beverage, that's 5.41 mg Epsom and 2.55 mg KHCO3 — matching 1.10 g × 4.93 mg/g ≈ 5.42 mg Epsom and 0.64 g × 4.00 mg/g ≈ 2.55 mg KHCO3. ✓
+**Sanity check against raw salt mass**: E3's final brew water carries Epsom 318.5 mg/L and KHCO3 150 mg/L (per [Experiment 3](../experiments/exp3.md)). Scaled to 17 g of beverage, that's 5.41 mg Epsom and 2.55 mg KHCO3 — matching 1.10 g × 4.93 mg/g ≈ 5.42 mg Epsom and 0.64 g × 4.00 mg/g ≈ 2.55 mg KHCO3. ✓
 
 ### Dilution Caveat
 
